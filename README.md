@@ -2,7 +2,7 @@
 
 Bản đồ tư duy tương tác hiện đại về kiến trúc và các khái niệm cốt lõi của Angular, được tích hợp trí tuệ nhân tạo Gemini để giải đáp thắc mắc thời gian thực.
 
-![Preview](background.png)
+![Preview](./assets/background.png)
 
 ## ✨ Tính năng nổi bật (Pro Max Features)
 
@@ -22,9 +22,11 @@ Bản đồ tư duy tương tác hiện đại về kiến trúc và các khái 
 ## 📦 Cài đặt & Chạy ứng dụng
 
 ### 1. Yêu cầu hệ thống
+
 - Đã cài đặt [Node.js](https://nodejs.org/) (phiên bản 18 trở lên).
 
 ### 2. Các bước thực hiện
+
 1. **Clone project** hoặc tải mã nguồn về máy.
 2. **Cài đặt dependencies**:
    ```bash
@@ -43,6 +45,7 @@ Bản đồ tư duy tương tác hiện đại về kiến trúc và các khái 
 ## 🚀 Deployment
 
 Dự án đã sẵn sàng để deploy lên **Vercel** hoặc **Render**:
+
 - Đã có file cấu hình `vercel.json`.
 - Hỗ trợ biến môi trường `GEMINI_API_KEY` trên server.
 
