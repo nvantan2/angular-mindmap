@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Angular Architecture Mindmap</title>
+    <link rel="stylesheet" href="/assets/angular_mindmap.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="header-area">
+        <h1 class="title-glow">Angular Mindmap</h1>
+        <p
+          style="
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+            max-width: 600px;
+          "
+        >
+          Khám phá kiến trúc và các khái niệm cốt lõi của Angular thông qua bản
+          đồ tương tác hiện đại.
+        </p>
+
+        <div class="search-container">
+          <div class="search-bar">
+            <svg
+              class="search-icon"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="text"
+              placeholder="Tìm kiếm khái niệm Angular..."
+              id="search"
+              oninput="filterNodes(this.value)"
+            />
+          </div>
+        </div>
+      </header>
+
+      <main id="map"></main>
+    </div>
+
+    <!-- Detail Modal -->
+    <div
+      id="detail-overlay"
+      class="detail-overlay"
+      onclick="closeDetail(event)"
+    >
+      <div class="detail-modal" onclick="event.stopPropagation()">
+        <span class="close-btn" onclick="closeDetail(event)">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </span>
+        <div id="detail-content-area"></div>
+      </div>
+    </div>
+
+    <script src="/assets/angular_mindmap.js"></script>
+  </body>
+</html>
